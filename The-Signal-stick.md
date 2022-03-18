@@ -9,4 +9,4 @@ The Signal stick comes with two options :
 The Signal stick item is unique for each pet.
 Also it can be customized using a resource pack (customModelData) or a head (using textureBase64).
 
-Have a look at the [pet config example](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/blob/master/pet_config_template.yml) given on this Git for more details.
+Have a look at the [pet config example](https://github.com/AlexandreChaussard/MCPets-Wiki/blob/master/pet_config_template.yml) given on this Git for more details.
