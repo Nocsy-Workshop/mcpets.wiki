@@ -1,17 +1,17 @@
-- [Home page](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki)
+- [Home page](https://github.com/MC-Models/mcpets/wiki)
 - Issues 
-  - [Common mistakes](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Common-mistakes)
-  - [Known bugs](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Known-bugs)
+  - [Common mistakes](https://github.com/MC-Models/mcpets/wiki/Common-mistakes)
+  - [Known bugs](https://github.com/MC-Models/mcpets/wiki/Known-bugs)
 
 - Tutorials
-  - [Setup your first pet](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Setup-your-first-pet)
-  - [The Signal stick](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/The-Signal-stick)
-  - [Permissions](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Permissions)
-  - [Config file](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Config-file)
-  - [Blacklisted words](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Blacklisted-words)
+  - [Setup your first pet](https://github.com/MC-Models/mcpets/wiki/Setup-your-first-pet)
+  - [The Signal stick](https://github.com/MC-Models/mcpets/wiki/The-Signal-stick)
+  - [Permissions](https://github.com/MC-Models/mcpets/wiki/Permissions)
+  - [Config file](https://github.com/MC-Models/mcpets/wiki/Config-file)
+  - [Blacklisted words](https://github.com/MC-Models/mcpets/wiki/Blacklisted-words)
 
 - MythicMobs
-  - [Targeters](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/MythicMobs-targeters)
+  - [Targeters](https://github.com/MC-Models/mcpets/wiki/MythicMobs-targeters)
 
 - WorldGuard
-  - [Flags](https://github.com/AlexandreChaussard/AdvancedPet-Wiki/wiki/Flags)
+  - [Flags](https://github.com/MC-Models/mcpets/wiki/Flags)
