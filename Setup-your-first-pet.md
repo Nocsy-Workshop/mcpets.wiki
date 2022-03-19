@@ -45,7 +45,7 @@ This is achieved through the [Signal Mechanic of MythicMobs](https://www.mythicm
 
 Basically, prepare the order in your MythicMob mob file using the trigger ~onSignal:YOUR_SIGNAL_TAG.
 
-When it's done, add "YOUR_SIGNAL_TAG" in the list of Signals values in the MCPets file of your pet.
+When it's done, add "YOUR_SIGNAL_TAG" in the list of Signals values in the MCPets file of your pet ([look at the end of the template if you don't know how to do it](https://github.com/AlexandreChaussard/MCPets-Wiki/blob/master/pet_config_template.yml)).
 
 If you have several orders to give, just add them to the list.
 Refer to [The Signal stick](https://github.com/MC-Models/mcpets/wiki/The-Signal-stick) to know how you can navigate through orders in game and cast them.
