@@ -1,9 +1,15 @@
+## Legend ##
+⏳ In progress
+✅ Done
+❌ Abandonned
+❓ To discuss
+
 ## Small changes & new features ##
 - Possibility to change the "back to the MCPets global menu" when in the interaction menu with any other items defined in "config.yml"
 - Possibility to hide the "Signal stick" even when the pet has signals available
   - Change the way signal sticks are currently handle to refer to a type of pet
   - Command to give oneself the signal stick
-- [?] Show skill on cooldown
+- ❓ Show skill on cooldown
   - Requires a skill to be triggered from MM coz of possible delays and cancel etc...
   - So it requires vendors to edit all their products to adapt it to the new system, or it won't show any cooldown
 - Create pet categories to show up in a menu when doing /mcpets, then it opens category menus (it'll help for selecting "living" from "cosmetic" pets) 
@@ -29,8 +35,8 @@
     - Permission for each skin
   - Create an in game menu to show the available skins
   - Define the "Active skin"
-  - [?] Create a mechanic in MM to apply a skin on spawn (that would replace the "model" mechanic not to conflict with it. Maybe I'd give it a test with the two enabled, see what happens)
-  - [?] Simply use the swap model mechanic offered by Tixco on spawn, which means no change to be made on Vendors side, that's good (gotta try that eventually)
+  - ❓ Create a mechanic in MM to apply a skin on spawn (that would replace the "model" mechanic not to conflict with it. Maybe I'd give it a test with the two enabled, see what happens)
+  - ❓ Simply use the swap model mechanic offered by Tixco on spawn, which means no change to be made on Vendors side, that's good (gotta try that eventually)
 
 ## Taming system ##
 - Define Foods in a specific file (Food file)
@@ -53,7 +59,7 @@
     - Depending on taming/health ?
   - Play MM skill on capture ? (I'm thinking of Pokeball animation eventually, I'll leave that to the vendors)
   - Capturing a pet stocks it has "living pet" for the player
-  - [?] There can not be multiple capture of the same pet at once
+  - ❓ There can not be multiple capture of the same pet at once
     - technical aspect : becomes more complicated and doesn't suit the old system
 	- logical aspect : what is the fundamental interest of having the same pet multiple times
 	- logical aspect of MCPets : makes it look like "collectioning pets", feels better to me
@@ -81,5 +87,5 @@
        - Define progression stats (Levels, Health, Attack, Power -to use in skills like healing for instance-, Inventory Size)
 	 - Define MM skill on level up (animations, particles, etc...)
        - Define evolving into another pet triggered at a certain level (swapping permissions, reseting stats)
-	    - [?] Can not evolve if there is already the evolved version within the owner's pet inventory, coz of what was explained in "capture system"
+	    - ❓ Can not evolve if there is already the evolved version within the owner's pet inventory, coz of what was explained in "capture system"
   - Show all the previous bullet points in the MCPets Menu when hovering the pet, in its description
