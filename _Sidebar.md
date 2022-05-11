@@ -1,4 +1,5 @@
 - [Home page](https://github.com/MC-Models/mcpets/wiki)
+- [Work in progress](https://github.com/MC-Models/mcpets/wiki/Work-in-progress)
 - Issues 
   - [Common mistakes](https://github.com/MC-Models/mcpets/wiki/Common-mistakes)
   - [Known bugs](https://github.com/MC-Models/mcpets/wiki/Known-bugs)
