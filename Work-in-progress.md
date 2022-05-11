@@ -13,6 +13,8 @@
   - Add a world blacklist
 - Add a mechanic to link a certain Mythic Mobs to a Pet (so you can summon pets not only through the menu, but other processes eventually)
 - Add a mechanic to give a pet permission
+- Add a flat SQL support
+- Add multi-server support to keep pets spawned between servers
 
 ## Inventory system ##
 - Possibility to store items in the pet inventory if enabled
