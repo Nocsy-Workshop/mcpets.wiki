@@ -5,7 +5,7 @@
 ❌ Abandonned
 ❓ To discuss
 
-## ⏳ Small changes & new features ⏳ ##
+## ⏳ Small changes & new features ##
 - Possibility to change the "back to the MCPets global menu" when in the interaction menu with any other items defined in "config.yml"
 - Possibility to hide the "Signal stick" even when the pet has signals available
   - Change the way signal sticks are currently handle to refer to a type of pet
@@ -23,7 +23,7 @@
 - Add a flat SQL support
 - Add multi-server support to keep pets spawned between servers
 - Add an option to prevent the player to open the interaction menu when holding a signal stick
-- Option to disable MySQL from config
+- 🧪 Option to disable MySQL from config
 
 ## Inventory system ##
 - Possibility to store items in the pet inventory if enabled
