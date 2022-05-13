@@ -1,6 +1,7 @@
 ## Legend ##
 ⏳ In progress
 ✅ Done
+🧪 To test
 ❌ Abandonned
 ❓ To discuss
 
