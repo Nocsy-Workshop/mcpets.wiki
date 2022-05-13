@@ -21,6 +21,7 @@
 - Add a mechanic to give a pet permission
 - Add a flat SQL support
 - Add multi-server support to keep pets spawned between servers
+- Add an option to prevent the player to open the interaction menu when holding a signal stick
 
 ## Inventory system ##
 - Possibility to store items in the pet inventory if enabled
