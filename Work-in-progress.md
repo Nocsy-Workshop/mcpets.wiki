@@ -5,7 +5,7 @@
 ❌ Abandonned
 ❓ To discuss
 
-## Small changes & new features ##
+## ⏳ Small changes & new features ⏳ ##
 - Possibility to change the "back to the MCPets global menu" when in the interaction menu with any other items defined in "config.yml"
 - Possibility to hide the "Signal stick" even when the pet has signals available
   - Change the way signal sticks are currently handle to refer to a type of pet
