@@ -12,6 +12,7 @@
   - [Blacklisted words](https://github.com/MC-Models/mcpets/wiki/Blacklisted-words)
 
 - MythicMobs
+  - [Mechanics](https://github.com/MC-Models/mcpets/wiki/Mechanics)
   - [Targeters](https://github.com/MC-Models/mcpets/wiki/MythicMobs-targeters)
 
 - WorldGuard
