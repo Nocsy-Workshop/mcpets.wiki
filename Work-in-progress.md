@@ -6,22 +6,23 @@
 ❓ To discuss
 
 ## ⏳ Small changes & new features ##
-- ⏳ Possibility to hide the "Signal stick" even when the pet has signals available
-  - Change the way signal sticks are currently handle to refer to a type of pet
+- 🧪 Possibility to hide the "Signal stick" even when the pet has signals available
+  - 🧪 Change the way signal sticks are currently handle to refer to a type of pet
   - 🧪 Command to give oneself the signal stick
+  - 🧪 Command to turn the player in hand item into a signal stick for a specific pet
+  - 🧪 Option to enable the "Signal Stick from the Menu" in the config 
 - ❓ Show skill on cooldown
   - Requires a skill to be triggered from MM coz of possible delays and cancel etc...
   - So it requires vendors to edit all their products to adapt it to the new system, or it won't show any cooldown
-- Create pet categories to show up in a menu when doing /mcpets, then it opens category menus (it'll help for selecting "living" from "cosmetic" pets) 
+- ⏳ Create pet categories to show up in a menu when doing /mcpets, then it opens category menus (it'll help for selecting "living" from "cosmetic" pets) 
 - 🧪 Possibility to change all the icons in the interaction menu
-  - Add the icons to the "itemsList.yml"
-- Disable pets in worlds
-  - Add a world blacklist
-- Add a mechanic to link a certain Mythic Mobs to a Pet (so you can summon pets not only through the menu, but other processes eventually)
-- Add a mechanic to give a pet permission
+  - 🧪 Add the icons to the "itemsList.yml"
+- 🧪 Disable pets in worlds
+  - 🧪 Add a world blacklist
+- 🧪 Add a mechanic to set a certain Mythic Mobs as a Pet (so you can summon pets not only through the menu, but other processes eventually)
 - Add a flat SQL support
 - Add multi-server support to keep pets spawned between servers
-- Add an option to prevent the player to open the interaction menu when holding a signal stick
+- 🧪 Add an option to prevent the player to open the interaction menu when holding a signal stick
 - 🧪 Option to disable MySQL from config
 
 ## Inventory system ##
