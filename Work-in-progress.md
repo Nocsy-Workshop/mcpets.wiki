@@ -26,12 +26,12 @@
 - 🧪 Add an option to prevent the player to open the interaction menu when holding a signal stick
 - 🧪 Option to disable MySQL from config
 
-## Inventory system ##
-- Possibility to store items in the pet inventory if enabled
-  - Define default inventory size for each pet
-    - make it work with the evolving system in which a pet can eventually add up space in this inventory
-  - Stock inventory into the DB
-  - Icon in the pet menu interaction
+## ⏳ Inventory system ##
+- ⏳ Possibility to store items in the pet inventory if enabled
+  - 🧪 Define default inventory size for each pet
+    - ⏳ make it work with the evolving system in which a pet can eventually add up space in this inventory
+  - 🧪 Stock inventory into the DB
+  - ⏳ Icon in the pet menu interaction
 
 ## Skins system ##
 - In the pet interaction menu, you can select a skin (if enabled)  
