@@ -31,9 +31,9 @@
   - 🧪 Define default inventory size for each pet
     - ⏳ make it work with the evolving system in which a pet can eventually add up space in this inventory
   - 🧪 Stock inventory into the DB
-  - ⏳ Icon in the pet menu interaction
+  - 🧪 Icon in the pet menu interaction
 
-## Skins system ##
+## ⏳ Skins system ##
 - In the pet interaction menu, you can select a skin (if enabled)  
   - Define a list of skins (models) for a specific pet (in the pet file)
     - Permission for each skin
