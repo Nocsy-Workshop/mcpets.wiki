@@ -6,11 +6,11 @@
 ❓ To discuss
 
 ## ⏳ Small changes & new features ##
-- 🧪 Possibility to hide the "Signal stick" even when the pet has signals available
-  - 🧪 Change the way signal sticks are currently handle to refer to a type of pet
-  - 🧪 Command to give oneself the signal stick
-  - 🧪 Command to turn the player in hand item into a signal stick for a specific pet
-  - 🧪 Option to enable the "Signal Stick from the Menu" in the config 
+- ✅ Possibility to hide the "Signal stick" even when the pet has signals available
+  - ✅ Change the way signal sticks are currently handle to refer to a type of pet
+  - ✅ Command to give oneself the signal stick (/mcpets signalsticks <player> <pet>)
+  - ✅ Command to turn the player in hand item into a signal stick for a specific pet (/mcpets signalsticks <pet>)
+  - ✅ Option to enable the "Signal Stick from the Menu" in the config 
 - ❓ Show skill on cooldown
   - Requires a skill to be triggered from MM coz of possible delays and cancel etc...
   - So it requires vendors to edit all their products to adapt it to the new system, or it won't show any cooldown
