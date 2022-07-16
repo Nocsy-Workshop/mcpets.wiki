@@ -26,7 +26,7 @@
 - 🧪 Add an option to prevent the player to open the interaction menu when holding a signal stick
 - 🧪 Option to disable MySQL from config
 - 🧪 Add a silent check to the pet command (/pets spawn <id> <player> true -s / (-s) being the optional silent argument)
-- Add mechanic to switch the pet behavior (passive, waiting, attack) - Turn OFF the following AI
+- 🧪 Add mechanic to switch the pet behavior (passive, waiting, attack) - Turn OFF the following AI
 - 🧪 Turn off/on the prefix in the language.yml file (simply add a space)
 - Turn off default name to keep MM naming system
 
