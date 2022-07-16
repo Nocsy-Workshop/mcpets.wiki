@@ -14,8 +14,8 @@
 - ❓ Show skill on cooldown
   - Requires a skill to be triggered from MM coz of possible delays and cancel etc...
   - So it requires vendors to edit all their products to adapt it to the new system, or it won't show any cooldown
-- 🧪 Create pet categories to show up in a menu when doing /mcpets, then it opens category menus (it'll help for selecting "living" from "cosmetic" pets)
-  - 🧪 Added a custom metada (960) to the pager system
+- ✅ Create pet categories to show up in a menu when doing /mcpets, then it opens category menus (it'll help for selecting "living" from "cosmetic" pets)
+  - 🧪 Added a custom metadata (960) to the pager system
 - 🧪 Possibility to change all the icons in the interaction menu
   - 🧪 Add the icons to the "itemsList.yml"
 - 🧪 Disable pets in worlds
@@ -31,11 +31,11 @@
 - 🧪 Turn off default name to keep MM naming system
 
 ## ⏳ Inventory system ##
-- ⏳ Possibility to store items in the pet inventory if enabled
-  - 🧪 Define default inventory size for each pet
+- ✅ Possibility to store items in the pet inventory if enabled
+  - ✅ Define default inventory size for each pet
     - ⏳ make it work with the evolving system in which a pet can eventually add up space in this inventory
   - 🧪 Stock inventory into the DB
-  - 🧪 Icon in the pet menu interaction
+  - ✅ Icon in the pet menu interaction
 
 ## ⏳ Skins system ##
 - In the pet interaction menu, you can select a skin (if enabled)  
