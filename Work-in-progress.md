@@ -15,20 +15,20 @@
   - Requires a skill to be triggered from MM coz of possible delays and cancel etc...
   - So it requires vendors to edit all their products to adapt it to the new system, or it won't show any cooldown
 - ✅ Create pet categories to show up in a menu when doing /mcpets, then it opens category menus (it'll help for selecting "living" from "cosmetic" pets)
-  - 🧪 Added a custom metadata (960) to the pager system
-- 🧪 Possibility to change all the icons in the interaction menu
-  - 🧪 Add the icons to the "itemsList.yml"
-- 🧪 Disable pets in worlds
-  - 🧪 Add a world blacklist
+  - ✅ Added a custom metadata (960) to the pager system
+- ✅ Possibility to change all the icons in the interaction menu
+  - ✅ Add the icons to the "itemsList.yml"
+- ✅ Disable pets in worlds
+  - ✅ Add a world blacklist
 - 🧪 Add a mechanic to set a certain Mythic Mobs as a Pet (so you can summon pets not only through the menu, but other processes eventually)
 - Add a flat SQL support
 - Add multi-server support to keep pets spawned between servers
-- 🧪 Add an option to prevent the player to open the interaction menu when holding a signal stick
-- 🧪 Option to disable MySQL from config
-- 🧪 Add a silent check to the pet command (/pets spawn <id> <player> true -s / (-s) being the optional silent argument)
+- ✅ Add an option to prevent the player to open the interaction menu when holding a signal stick
+- ✅ Option to disable MySQL from config
+- ✅ Add a silent check to the pet command (/pets spawn <id> <player> true -s / (-s) being the optional silent argument)
 - 🧪 Add mechanic to switch the pet behavior (passive, waiting, attack) - Turn OFF the following AI
-- 🧪 Turn off/on the prefix in the language.yml file (simply add a space)
-- 🧪 Turn off default name to keep MM naming system
+- ✅ Turn off/on the prefix in the language.yml file (just put "" if you want no prefix)
+- ✅ Turn off default name to keep MM naming system
 
 ## ⏳ Inventory system ##
 - ✅ Possibility to store items in the pet inventory if enabled
