@@ -38,11 +38,10 @@
   - ✅ Icon in the pet menu interaction
 
 ## ⏳ Skins system ##
-- In the pet interaction menu, you can select a skin (if enabled)  
-  - Define a list of skins (models) for a specific pet (in the pet file)
-    - Permission for each skin
-  - Create an in game menu to show the available skins
-  - Define the "Active skin"
+- 🧪 In the pet interaction menu, you can select a skin (if enabled)  
+  - 🧪 Define a list of skins (models) for a specific pet (in the pet file)
+    - 🧪 Permission for each skin
+  - 🧪 Create an in game menu to show the available skins
   - ❓ Create a mechanic in MM to apply a skin on spawn (that would replace the "model" mechanic not to conflict with it. Maybe I'd give it a test with the two enabled, see what happens)
   - ❓ Simply use the swap model mechanic offered by Tixco on spawn, which means no change to be made on Vendors side, that's good (gotta try that eventually)
 
