@@ -34,7 +34,7 @@
 - ✅ Possibility to store items in the pet inventory if enabled
   - ✅ Define default inventory size for each pet
     - ⏳ make it work with the evolving system in which a pet can eventually add up space in this inventory
-  - 🧪 Stock inventory into the DB
+  - ✅ Stock inventory into the DB
   - ✅ Icon in the pet menu interaction
 
 ## ⏳ Skins system ##
