@@ -11,7 +11,7 @@
   - ✅ Command to give oneself the signal stick (/mcpets signalsticks <player> <pet>)
   - ✅ Command to turn the player in hand item into a signal stick for a specific pet (/mcpets signalsticks <pet>)
   - ✅ Option to enable the "Signal Stick from the Menu" in the config 
-- ❓ Show skill on cooldown
+- ❌ Show skill on cooldown
   - Requires a skill to be triggered from MM coz of possible delays and cancel etc...
   - So it requires vendors to edit all their products to adapt it to the new system, or it won't show any cooldown
 - ✅ Create pet categories to show up in a menu when doing /mcpets, then it opens category menus (it'll help for selecting "living" from "cosmetic" pets)
@@ -21,7 +21,7 @@
 - ✅ Disable pets in worlds
   - ✅ Add a world blacklist
 - ✅ Add a mechanic to set a certain Mythic Mobs as a Pet (so you can summon pets not only through the menu, but other processes eventually)
-- Add a flat SQL support
+- ❌ Add a flat SQL support
 - Add multi-server support to keep pets spawned between servers
 - ✅ Add an option to prevent the player to open the interaction menu when holding a signal stick
 - ✅ Option to disable MySQL from config
