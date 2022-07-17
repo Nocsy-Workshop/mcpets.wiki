@@ -30,20 +30,18 @@
 - ✅ Turn off/on the prefix in the language.yml file (just put "" if you want no prefix)
 - ✅ Turn off default name to keep MM naming system
 
-## ⏳ Inventory system ##
+## ✅ Inventory system ##
 - ✅ Possibility to store items in the pet inventory if enabled
   - ✅ Define default inventory size for each pet
     - ⏳ make it work with the evolving system in which a pet can eventually add up space in this inventory
   - ✅ Stock inventory into the DB
   - ✅ Icon in the pet menu interaction
 
-## ⏳ Skins system ##
-- 🧪 In the pet interaction menu, you can select a skin (if enabled)  
-  - 🧪 Define a list of skins (models) for a specific pet (in the pet file)
-    - 🧪 Permission for each skin
-  - 🧪 Create an in game menu to show the available skins
-  - ❓ Create a mechanic in MM to apply a skin on spawn (that would replace the "model" mechanic not to conflict with it. Maybe I'd give it a test with the two enabled, see what happens)
-  - ❓ Simply use the swap model mechanic offered by Tixco on spawn, which means no change to be made on Vendors side, that's good (gotta try that eventually)
+## ✅ Skins system ##
+- ✅ In the pet interaction menu, you can select a skin (if enabled)  
+  - ✅ Define a list of skins (models) for a specific pet (in the pet file)
+    - ✅ Permission for each skin
+  - ✅ Create an in game menu to show the available skins
 
 ## Taming system ##
 - Define Foods in a specific file (Food file)
