@@ -6,6 +6,7 @@
 
 - Tutorials
   - [Setup your first pet](https://github.com/MC-Models/mcpets/wiki/Setup-your-first-pet)
+  - [Categories](https://github.com/MC-Models/mcpets/wiki/Categories)
   - [The Signal stick](https://github.com/MC-Models/mcpets/wiki/The-Signal-stick)
   - [Permissions](https://github.com/MC-Models/mcpets/wiki/Permissions)
   - [Config file](https://github.com/MC-Models/mcpets/wiki/Config-file)
