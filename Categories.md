@@ -1,8 +1,8 @@
-# What for ?
+## What for ?
 
 **Categories** are a way of organizing your pets in the _/mcpets menu_.
 
-# How to ?
+## How to ?
 
 To create a category, follow these steps:
 - Go into _./plugins/MCPets/Categories_ folder
