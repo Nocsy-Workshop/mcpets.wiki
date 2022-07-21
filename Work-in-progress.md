@@ -30,6 +30,7 @@
 - ✅ Turn off/on the prefix in the language.yml file (just put "" if you want no prefix)
 - ✅ Turn off default name to keep MM naming system
 - ⏳ Add an option to despawn the pet on dismount
+- ⏳ Save skin choice for each pet
 
 ## ✅ Inventory system ##
 - ✅ Possibility to store items in the pet inventory if enabled
