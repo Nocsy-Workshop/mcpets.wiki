@@ -30,6 +30,7 @@
 - ✅ Turn off/on the prefix in the language.yml file (just put "" if you want no prefix)
 - ✅ Turn off default name to keep MM naming system
 - ⏳ [issue] when changing skin the pet's name disappear, same with the "setpet" mechanic
+- ⏳ [issue] "setname" mechanic doesn't update the pet's name
 - ⏳ Add an option to despawn the pet on dismount
 - ⏳ Save skin choice for each pet
 
