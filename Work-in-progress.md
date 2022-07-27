@@ -12,6 +12,7 @@
   - So it requires vendors to edit all their products to adapt it to the new system, or it won't show any cooldown
 - ❌ Add a flat SQL support
 - Add multi-server support to keep pets spawned between servers
+- ✅ [issue] Skins are not loaded if it's a middle file (get crushed by the others)
 - ⏳ [issue] "setname" mechanic doesn't update the pet's name
 - ⏳ [issue] 8 pets in the category menu ain't showing, while 9 does due to the pager being here
 - ⏳ Add an option to despawn the pet on dismount
