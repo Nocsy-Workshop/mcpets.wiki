@@ -17,6 +17,7 @@
 - ⏳ [issue] 8 pets in the category menu ain't showing, while 9 does due to the pager being here
 - ⏳ Add an option to despawn the pet on dismount
 - ⏳ Save skin choice for each pet
+- Add support for factions plugin for flags
 
 ## ⏳ Inventory system ##
 - ✅ Possibility to store items in the pet inventory if enabled
