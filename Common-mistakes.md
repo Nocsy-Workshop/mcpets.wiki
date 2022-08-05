@@ -2,7 +2,7 @@ Here you can find a list of the common mistakes and how to fix them.
 
 ## Requirements not satisfied
 
-Please make sure your server has ModelEngine r2.2.0 at least installed and a MythicMobs version that is compatible with ModelEngine.
+Please make sure your server has ModelEngine r2.2.0 at least installed and a MythicMobs 5.0.0+ version that is compatible with ModelEngine.
 That is the cause of several tickets, so please check this first.
 If you want to use the custom flags, make sure you have WorldGuard and WorldEdit installed.
 
