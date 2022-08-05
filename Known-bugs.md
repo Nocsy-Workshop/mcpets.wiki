@@ -1,1 +1,0 @@
-Here is a a list of the reported bugs that are still unpatched or yet to test : [None]
